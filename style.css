@@ -13,7 +13,7 @@ body{
 .hero{
     width: 100%;
     height: 100vh;
-    background-image: url(./images/explosive-golden-sunset-over-rugged-peaks-free-photo.jpg);
+    background-image: url(./images/background.jpg);
     background-repeat: no-repeat;
     background-position: center;
     background-size: cover;
@@ -63,4 +63,10 @@ body{
 
 .download a:hover{
     color:white;
+}
+
+
+table, tr, th, td{
+    border: 1px solid red;
+    border-collapse: collapse;
 }
