@@ -70,3 +70,132 @@ table, tr, th, td{
     border: 1px solid red;
     border-collapse: collapse;
 }
+
+
+#nav{
+    background-color: rgba(127, 255, 212, 0.588);
+    height: 50px;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav_a{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav_a > a{
+    /* margin: 0 10px; */
+}
+
+#logo{
+    width: 20%;
+}
+.nav_a{
+    width: 60%;
+}
+#user{
+    width: 20%;
+    text-align: center;
+    padding-left: 130px;
+}
+
+#nav2{
+    height: 60px;
+    background-color: rgb(71, 118, 102);
+    color: black;
+
+    display: grid;
+    grid-template-columns: 1fr 3fr 1fr;
+    align-content: center;
+
+    position: fixed;
+    top: 0;
+    width: 100%;
+    left: 0;
+    z-index: 10;
+}
+
+#logo2, #user2{
+    /* text-align: center; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #fff;
+    cursor: pointer;
+}
+
+.nav_a2{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+}
+
+.nav_a2 > a{
+    /* background-color: aqua; */
+    line-height:58px;
+    width: 100%;
+    text-align: center;
+    text-decoration: none;
+    color: white;
+    
+}
+
+#mainSection{
+    display: grid;
+    grid-template-columns: 1fr 3fr 1fr;
+    
+    min-height: 100vh;
+    margin-top: 60px;
+}
+
+#leftSide{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 20px;
+    gap: 20px;
+    background-color: azure;
+}
+
+#leftSide > a{
+    text-decoration: none;
+    width: 100%;
+    border-bottom: 1px solid;
+    text-align: center;
+    padding-bottom: 15px;
+}
+
+#leftSide > a:last-child{
+    border-bottom: none;
+}
+
+#midleSide{
+    padding: 20px;
+    background-color: beige;
+}
+
+#rightSide{
+    padding: 20px;
+    background-color: azure;
+}
+
+h4{
+    width: 80px;
+    height: 40px;
+    border: 1px solid ;
+    text-align: center;
+}
+
+footer{
+    background-color: black;
+    height: 40px;
+    color: white;
+    text-align: center;
+    font-size: 1.1rem;
+    padding: 10px 0;
+}
