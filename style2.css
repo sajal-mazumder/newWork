@@ -1,0 +1,76 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* nav bar design */
+
+#navBar{
+    width: 100%;
+    height: 60px;
+    background-color: gray;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    align-content: center;
+    text-align: center;
+}
+
+#navBar > a{
+    text-decoration: none;
+    color: white;
+    font-size: 1.2rem;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+
+    width: 100%;
+    /* background-color: aquamarine; */
+    line-height: 60px;
+    
+}
+
+#navBar > a:hover{
+    background-color: black;
+}
+
+/* slide section */
+
+.sliderSection{
+    width: 85%;
+    min-height: 90vh;
+    margin: 30px auto;
+}
+
+#sliderContent{
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 20px 0;
+}
+
+#sliderContent > h2, h4{
+    margin: 10px 0;
+}
+
+#sliderImages{
+    
+
+    /* display: flex;
+    overflow: hidden; */
+
+    background-position: cover;
+
+}
+
+#slideimage1 {
+    width: 700px;
+    height: 550px;
+}
+#jk{
+    width: 1200px;
+    height: 550px;
+}
+
+#slideimage3{
+    width: 700px;
+    height: 550px;
+    
+}
